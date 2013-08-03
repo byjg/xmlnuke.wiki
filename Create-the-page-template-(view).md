@@ -77,4 +77,4 @@ These snippets may be located in two folders:
 * data/sites/YOURSITE/snippet
 
 The location that is within your site always has priority and overwrites any definition in "data/shared". Because of this, it is advisable to copy the snippets that will be modified to the folder on your site.
-Another important piece of information: The Snippets created within space number 2 (in the previous figure) are called [XSL Structural Snippets](https://github.com/byjg/xmlnuke/wiki/XSL-Structural-Snippets) and the snippets created in space number 3 are called Snippets of Xml Objects or [https://github.com/byjg/xmlnuke/wiki/XSL-Templates-Snippets](XSL Template Snippets)
+Another important piece of information: The Snippets created within space number 2 (in the previous figure) are called [XSL Structural Snippets](XSL-Structural-Snippets) and the snippets created in space number 3 are called Snippets of Xml Objects or [XSL Template Snippets](XSL-Templates-Snippets)
