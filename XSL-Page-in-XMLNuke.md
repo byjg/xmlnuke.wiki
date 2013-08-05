@@ -14,7 +14,7 @@ Note that the blocks 1 and 3 are the header and the tail of the document. In eve
 
 ##### Close your tags
 
-If you do not close a tag, e.g: &lt;a&gt; and &lt;/a&gt; the XSL document will not be parsed raising an error. Some tags are empty like &lt;br&gt; and your have to close them, e.g.: &lt;br&gt; to &lt;br/&gt;. The final slash indicates that this tag is empty. Below the common tags are usually not closed in HTML and you have to close in XSL:
+If you do not close a tag, e.g: ``<a>`` and ``</a>`` the XSL document will not be parsed raising an error. Some tags are empty like ``<br>`` and your have to close them, e.g.: ``<br>`` to ``<br/>``. The final slash indicates that this tag is empty. Below the common tags are usually not closed in HTML and you have to close in XSL:
 
 ```
 * <br> change to <br />
@@ -28,7 +28,7 @@ If you do not close a tag, e.g: &lt;a&gt; and &lt;/a&gt; the XSL document will n
 
 In XSL the '&' char have a special meaning. You have to remember to change all & to &amp; in your code;
 
-HTML Entities is another issue in XSL. HTML entities are the char '&', a text and the char ';' at the end, e.g. &amp;copy; and &amp;nbsp;. By Default, XSL does not recognize any textual html entity, only the &lt; (<) and the &gt; (>). All others will cause an error. To avoid this you can use the HEXADECIMAL form. 
+HTML Entities is another issue in XSL. HTML entities are the char '&', a text and the char ';' at the end, e.g. &amp;copy; and &amp;nbsp;. By Default, XSL does not recognize any textual html entity, only the ``&lt;`` (``<``) and the ``&gt;`` (``>``). All others will cause an error. To avoid this you can use the HEXADECIMAL form. 
 
 ##### Two or more spaces and break line are not considerated
 
@@ -57,7 +57,7 @@ Some candidates to be a "snippet":
 * The content block;
 * The list of products in a shop in e-Commerce
 
-Once I strip off the source code, I have to create a reference to it. This reference is the tag &lt;xmlnuke- followed by the name of the snippet:
+Once I strip off the source code, I have to create a reference to it. This reference is the tag ``<xmlnuke-`` followed by the name of the snippet:
 
 ````
 <xmlnuke-menucss/>
