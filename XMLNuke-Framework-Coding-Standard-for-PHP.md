@@ -10,7 +10,7 @@ These guide is intended to be used to making changes in the XMLNuke Framework an
 
 Write any HTML element inside the XMLNuke Framework or projects using XMLNuke is strictly prohibited . XMLNuke produces XML or JSON based on the serialization of the objects. Write HTML elements or pure text using *echo*, *print*, *printf*, *print_r*, *var_dump* or similar is prohibited and may cause malfunction in the project. 
 
-XMLNuke to not work with HTML, instead of this, you can use the XSL pages and snippets to produce your code. You have to open the \(<?php\) tag at the first line and close it in the last line. If you want you may leave it open. You cannot put more than one \(<?php\) tag inside the project.
+XMLNuke to not work with HTML, instead of this, you can use the XSL pages and snippets to produce your code. You have to open the ``<?php`` tag at the first line and close it in the last line. If you want you may leave it open. You cannot put more than one ``<?php`` tag inside the project.
 
 ### Identation
 
@@ -66,7 +66,7 @@ Need to end with ".anydata.xml"
 
 #### Snippet files
 
-Need to be composed with the name of snippet plus "_snippet.inc" at the end. e.g. \(htmlbody_snippet.inc\)
+Need to be composed with the name of snippet plus "_snippet.inc" at the end. e.g. ``htmlbody_snippet.inc``
 
 ### Functions, Methods, Properties and Variables
 
