@@ -4,6 +4,8 @@ This document provides guidelines for code formatting and documentation to indiv
 
 These guide is intended to be used to making changes in the XMLNuke Framework and for programming projects based on XMLNuke. 
 
+If you use Netbeans you can download the proper config for this code convention [here](https://github.com/byjg/xmlnuke/raw/master/utils/IDE/netbeans_code_pattern.zip).
+
 ## PHP File Formatting
 
 ### General
@@ -87,4 +89,3 @@ All letters used in a constant name must be capitalized, while all words in a co
 For example, EVENT_POST_INFORMATION is permitted but EVENT_POSTINFORMATION is not.
 
 Constants must be defined as class members with the "const" modifier. Defining constants in the global scope with the "define" function is permitted but strongly discouraged.
-
