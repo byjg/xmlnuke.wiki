@@ -89,3 +89,72 @@ All letters used in a constant name must be capitalized, while all words in a co
 For example, EVENT_POST_INFORMATION is permitted but EVENT_POSTINFORMATION is not.
 
 Constants must be defined as class members with the "const" modifier. Defining constants in the global scope with the "define" function is permitted but strongly discouraged.
+
+
+## PHP Code Demarcation
+
+PHP code must always be delimited by the full-form, standard PHP tags:
+
+```PHP
+<?php
+ 
+?>
+```
+Short tags are never allowed. For files containing only PHP code, the closing tag must always be omitted (See General standards).
+
+## Strings
+
+### String Literals
+
+When a string is literal without any variable substitutions, the apostrophe or "single quote" should always be used to demarcate the string:
+
+```
+$someVar = 'Some String';
+```
+
+### String Literals Containing Apostrophes
+
+When a literal string itself contains apostrophes, you can to demarcate the string with quotation marks or "double quotes".
+
+```
+$name = "Joana D'arc";
+```
+
+This syntax is preferred over escaping apostrophes as it is much easier to read.
+
+It is highly recommended do not to use literal strings with apostrophes inside SQL statements. Instead, prefer to use prepared statements. 
+
+### Variable Substitution
+
+Variable substitution is permitted using either of these forms:
+
+```
+$message = "You can $permission with this object";
+
+$message = "You can {$permission} with this object";
+```
+
+For consistency, this form is not permitted:
+
+$greeting = "Hello ${name}, welcome back!";
+
+### String Concatenation
+
+Strings must be concatenated using the "." operator. A space must always be added before and after the "." operator to improve readability:
+
+```
+$someStr = 'This i' . 's concatenated.';
+```
+
+It is encouraged to use variable substituiton or `sprintf` instead concatenate variables and literals. When it is necessary concatenating strings with the "." operator, it is a good practice to break the statement into multiple lines to improve readability. In these cases, each successive line should be padded with tabs such that the opening double/apostophre quote is aligned with the previous opening double quote/apostophre:
+
+```
+$sql = 'This is a big string a it needs to be ' .
+      'concatenated in a several lines ' .
+      'for improve readability';
+```
+
+## Arrays
+
+### Numerically Indexed Arrays
+
