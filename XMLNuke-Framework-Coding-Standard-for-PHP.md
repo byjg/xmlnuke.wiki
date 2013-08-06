@@ -136,7 +136,9 @@ $message = "You can {$permission} with this object";
 
 For consistency, this form is not permitted:
 
-$greeting = "Hello ${name}, welcome back!";
+```
+$message = "You can ${permission} with this object";
+```
 
 ### String Concatenation
 
