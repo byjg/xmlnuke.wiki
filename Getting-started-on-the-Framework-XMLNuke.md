@@ -2,7 +2,7 @@ XMLNuke is a Web Development Framework focused on the Data. Programming in XMLNu
 
 ## Basic Example
 
-Imagine that my client ask to me to develop a little bit more advanced 'Hello World' page. In that page we have to put several titles, dates and how much day from this date until now in a box. 
+Imagine that my client ask to me to develop a simple page. In that page we have to put several titles, dates and how much day from this date until now in a box. 
 
 If am using pure PHP I would write something like this:
 
