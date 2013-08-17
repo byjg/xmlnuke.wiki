@@ -192,5 +192,6 @@ You can use the same code to do a lot of things like:
 * Integrate your application with a Javascript / Ajax requests
 * Change the view easily by changing the Snippet XSL
 * Create A/B tests
+* HTML version, mobile version and Facebook version!!!
 
 Besides XMLNuke is tested and run on several operational systems like Windows, BSD or any Linux flavor. 
