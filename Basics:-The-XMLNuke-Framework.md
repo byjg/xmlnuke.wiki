@@ -41,7 +41,7 @@ This is a reasonable way to write a code. But have some issues:
 
 I can make this code better, like creating model classes but PHP still allowing me to do what I did before. 
 
-XMLNuke, in turn, creates a new paradigm of programming in PHP. I do not think on "how", but "what" I want to produce. The programming XMLNuke is 100% object-oriented and code reading is much more simplified. In that page I do not care if the information will be in a box or not. It is important to know "what" i want: "A list of title, dates and days". 
+XMLNuke, in turn, creates a new paradigm of programming in PHP. I do not think on "how", but "what" I want to produce. The programming XMLNuke is 100% object-oriented and read the code is much more simplified. In that scenario I do not care if the information will be in a box or not. It is important to know "what" i want: "A list of title, dates and days". 
 
 Keeping this in mind the XMLNuke code would like this:
 
@@ -183,3 +183,14 @@ You can also use the [XMLNuke Template Engine and Snippets](https://github.com/b
 
 </xsl:template>
 ```
+
+#### Benefits of this approach
+
+You can use the same code to do a lot of things like:
+
+* Integrate your application with another application that consumes XML
+* Integrate your application with a Javascript / Ajax requests
+* Change the view easily by changing the Snippet XSL
+* Create A/B tests
+
+Besides XMLNuke is tested and run on several operational systems like Windows, BSD or any Linux flavor. 
