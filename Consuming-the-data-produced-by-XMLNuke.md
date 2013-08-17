@@ -182,4 +182,51 @@ I will get
 
 ## Consuming the Data
 
+In this example will consume the data in a JSON request. To do this we have a `select` tag with the countries get from the XMLNuke module and on change the item get the associated city using JSON too. 
+
+The HTML code will be:
+
+```html
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+
+<select id="country" name="id"></select>
+
+<span id='cities'></span>
+```
+
+and the JavaScript
+
+```html
+<script type='text/javascript'>
+    $(function(){
+    $.getJSON("http://my.server/xmlnuke.php", {module: 'sample.ListCountries', rawjson: "true", xpath: '//Country'}, function(data){
+	   var $country = $("#country");
+           $country.empty();
+           $country.append($('<option></option>').attr("value", "").text('-- Select One --'));
+           $.each(data.Country, function () {
+               $country.append($('<option></option>').attr("value", this.ID).text(this.Name));
+           });
+       });
+    });
+
+
+    $("#country").change(function(){
+       $.getJSON("http://my.server/xmlnuke.php", {module: 'sample.ListCountries', rawjson: "true", xpath: '//City', id: $(this).val()}, function(data){
+	  var $cities = $("#cities");
+          $cities.empty();
+
+	  if (data.City == undefined)
+		return;
+
+          var options = '';
+          $.each(data.City, function () {
+              options += '<option value="' + this.ID + '">' + this.Name + '</option>';
+          });
+
+          $("#cities").html('<select id="city">' + options + '</select>');
+
+       });
+    });
+</script>
+```
 
