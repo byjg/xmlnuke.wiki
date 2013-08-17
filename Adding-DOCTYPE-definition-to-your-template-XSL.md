@@ -1,6 +1,7 @@
 This is the basic [Page XSL Template](XSL-Page-in-XMLNuke):
 
-```XSLT
+```xslt
+<?xml version="1.0" encoding="utf-8"?>
 <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
 	<xsl:output method="xml"/>
 	<xsl:template match="/">
@@ -16,7 +17,7 @@ This is the basic [Page XSL Template](XSL-Page-in-XMLNuke):
 
 But, sometimes you have to define the DOCTYPE directive to be compatible with XHTML and HTML5. To do this, you can create a page using this code:
 
-```XSLT
+```xslt
 <?xml version="1.0" encoding="utf-8"?>
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
 
