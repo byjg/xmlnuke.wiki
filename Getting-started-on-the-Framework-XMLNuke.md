@@ -1,6 +1,6 @@
 XMLNuke is a Web Development Framework focused on the Data. Programming in XMLNuke you'll never more worry about open and close PHP tags and manage spaghetti code. All of your code is fully based in objects and all code produces only data in XML or JSON, you choose.
 
-## Basic Example
+## Getting Started
 
 Imagine that my client ask to me to develop a simple page. In that page we have to put several titles, dates and how much day from this date until now in a box. 
 
