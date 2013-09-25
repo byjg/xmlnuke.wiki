@@ -47,7 +47,7 @@ DRIVER://USERNAME[:PASSWORD]@SERVER[:PORT]/DATABASE[?KEY1=VALUE1&KEY2=VALUE2&...
 
 The driver is any PDO driver available in your PHP installation. The list of all existing PDO drivers is available [here](http://www.php.net/manual/pdo.drivers.php). The driver name is the name of the PDO extension, without the 'pdo_' by default.
 
-XMLNuke have two special drivers. One is a driver for the [SQLRelay](http://sqlrelay.sourceforge.net/). SQLRelay is a persistent database connection pooling, proxying, load balancing and query routing system for Unix and Linux. Another driver is a native implementation of the Oracle OCI8 library. This is necessary because the PDO Oracle driver still in beta stage and some platforms could not install this driver.
+XMLNuke have two special drivers. One is a driver for the [SQLRelay](http://sqlrelay.sourceforge.net/). SQLRelay is a persistent database connection pooling, proxying, load balancing and query routing system for Unix and Linux. Another driver is a native implementation of the Oracle OCI8 library. This is necessary because the PDO Oracle driver still *EXPERIMENTAL* and some platforms could not install this driver.
 
 The driver name for SQLRelay is `sqlrelay` and the driver name for oracle native implementation is `oci8`
 
@@ -75,7 +75,7 @@ mysql://root@localhost/test
 mysql://root:1234@localhost/test
 ```
 
-**Connect to a SQL Lite database at /data/users.sqlite **
+**Connect to a SQL Lite database at /data/users.sqlite**
 
 ```url
 sqlite:///data/users.sqlite
