@@ -90,6 +90,4 @@ sqlrelay://joao:1234@192.168.1.3/test
 
 
 
-This check on file `_db.anydata.xml` for the proper 
-
-https://github.com/byjg/xmlnuke/wiki/Connecting-to-Data-Sources
+### See also [Connecting to Data Sources](https://github.com/byjg/xmlnuke/wiki/Connecting-to-Data-Sources)
