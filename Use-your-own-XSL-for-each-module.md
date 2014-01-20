@@ -14,11 +14,11 @@ Here some examples:
 ```
 public function getXsl()
 {
-   if (strpos($this->_context->getXsl(), "admin_page"))
+   // Avoid to process standard modules with admin and exception templates
+   if (($this->_context->getXsl() == "admin") || ($this->_context->getXsl() == "admin"))
    {
       $this->_context->setXsl($this->_context->get("xmlnuke.DEFAULTPAGE"));
    }
-
    // Default XSL (get from parameter or config)
    $xslFile = new XSLFilenameProcessor($this->_context->getXsl());
 
