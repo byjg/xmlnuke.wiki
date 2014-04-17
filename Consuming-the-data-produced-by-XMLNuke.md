@@ -1,4 +1,4 @@
-XMLNuke by default will try transform the XML produced in HTML by using the XSL. But you can get the raw data in XML or JSON by adding in the URL the parameter `rawxml` or `rawjson`. 
+XMLNuke by default will try transform the XML produced in HTML by using the XSL. But you can get the raw data in XML or JSON by adding in the URL the parameter `raw` followed by `xml` or `json`. 
 
 The example bellow will try transform using XSLT a module called CountryList 
 
@@ -9,13 +9,13 @@ http://my.server/xmlnuke.php?module=sample.countrylist
 The example bellow will get the CountryList result in a JSON
 
 ```
-http://my.server/xmlnuke.php?module=sample.countrylist&rawjson=true
+http://my.server/xmlnuke.php?module=sample.countrylist&raw=json
 ```
 
 or XML:
 
 ```
-http://my.server/xmlnuke.php?module=sample.countrylist&rawxml=true
+http://my.server/xmlnuke.php?module=sample.countrylist&raw=xml
 ```
 
 ## Creating the Classes
@@ -133,7 +133,7 @@ This code contains the classes and collections for create and group the Country 
 So, calling:
 
 ```
-http://my.server/xmlnuke.php?module=sample.ListCountries&rawjson=true&xpath=//Country
+http://my.server/xmlnuke.php?module=sample.ListCountries&raw=json&xpath=//Country
 ```
 
 I will get:
@@ -160,7 +160,7 @@ I will get:
 And
 
 ```
-http://my.server/xmlnuke.php?module=sample.ListCountries&rawjson=true&xpath=//City&id=1
+http://my.server/xmlnuke.php?module=sample.ListCountries&raw=json&xpath=//City&id=1
 ```
 
 I will get
@@ -199,7 +199,7 @@ and the JavaScript
 ```html
 <script type='text/javascript'>
     $(function(){
-    $.getJSON("http://my.server/xmlnuke.php", {module: 'sample.ListCountries', rawjson: "true", xpath: '//Country'}, function(data){
+    $.getJSON("http://my.server/xmlnuke.php", {module: 'sample.ListCountries', raw: "json", xpath: '//Country'}, function(data){
 	   var $country = $("#country");
            $country.empty();
            $country.append($('<option></option>').attr("value", "").text('-- Select One --'));
@@ -211,7 +211,7 @@ and the JavaScript
 
 
     $("#country").change(function(){
-       $.getJSON("http://my.server/xmlnuke.php", {module: 'sample.ListCountries', rawjson: "true", xpath: '//City', id: $(this).val()}, function(data){
+       $.getJSON("http://my.server/xmlnuke.php", {module: 'sample.ListCountries', raw: "json", xpath: '//City', id: $(this).val()}, function(data){
 	  var $cities = $("#cities");
           $cities.empty();
 
