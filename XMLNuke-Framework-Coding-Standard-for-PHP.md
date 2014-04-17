@@ -40,7 +40,7 @@ In general, abstract classes follow the same conventions as classes. You may add
 
 In general, interfaces follow the same conventions as classes, with one additional rule: interface names must start with 'I' in uppercase. Example:
 
-```
+```php
 interface IPerson
 {
 }
@@ -95,7 +95,7 @@ Constants must be defined as class members with the "const" modifier. Defining c
 
 PHP code must always be delimited by the full-form, standard PHP tags:
 
-```PHP
+```php
 <?php
  
 ?>
@@ -108,7 +108,7 @@ Short tags are never allowed. For files containing only PHP code, the closing ta
 
 When a string is literal without any variable substitutions, the apostrophe or "single quote" should always be used to demarcate the string:
 
-```
+```php
 $someVar = 'Some String';
 ```
 
@@ -116,7 +116,7 @@ $someVar = 'Some String';
 
 When a literal string itself contains apostrophes, you can to demarcate the string with quotation marks or "double quotes".
 
-```
+```php
 $name = "Joana D'arc";
 ```
 
@@ -128,7 +128,7 @@ It is highly recommended do not to use literal strings with apostrophes inside S
 
 Variable substitution is permitted using either of these forms:
 
-```
+```php
 $message = "You can $permission with this object";
 
 $message = "You can {$permission} with this object";
@@ -136,7 +136,7 @@ $message = "You can {$permission} with this object";
 
 For consistency, this form is not permitted:
 
-```
+```php
 $message = "You can ${permission} with this object";
 ```
 
@@ -144,13 +144,13 @@ $message = "You can ${permission} with this object";
 
 Strings must be concatenated using the "." operator. A space must always be added before and after the "." operator to improve readability:
 
-```
+```php
 $someStr = 'This i' . 's concatenated.';
 ```
 
 It is encouraged to use variable substituiton or `sprintf` instead concatenate variables and literals. When it is necessary concatenating strings with the "." operator, it is a good practice to break the statement into multiple lines to improve readability. In these cases, each successive line should be padded with tabs such that the opening double/apostophre quote is aligned with the previous opening double quote/apostophre:
 
-```
+```php
 $sql = 'This is a big string a it needs to be ' .
       'concatenated in a several lines ' .
       'for improve readability';
