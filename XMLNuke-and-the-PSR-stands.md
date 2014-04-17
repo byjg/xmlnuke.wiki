@@ -8,7 +8,7 @@ Bellow a simple list of what PSR stands XMLNuke follow
 | PSR-1 | Code Standard | Parcial. Some classes are not ported | [Click Here](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md)
 | PSR-2 | Code Style    | Parcial. Some classes are not ported | [Click Here](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md)
 | PSR-3 | Logger Interface | Not implemented. TODO: create a interface for Log4Php | [Click Here](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-3-logger-interface.md)
-| PSR-4 | Autoloader | Compliant | [Click Here](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-4-autoloader.md)
+| PSR-4 | Autoloader | Support | [Click Here](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-4-autoloader.md)
 
 
 
