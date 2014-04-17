@@ -11,7 +11,7 @@ Here some examples:
 
 ### Default Implementation
 
-```
+```php
 public function getXsl()
 {
    // Avoid to process standard modules with admin and exception templates
@@ -29,7 +29,7 @@ public function getXsl()
 
 ### Force to use your own XSL
 
-```
+```php
 public function getXsl()
 {
    // Forced XSL (used only one time)
@@ -41,7 +41,7 @@ public function getXsl()
 
 ### Force to use your own XSL and make it default from now
 
-```
+```php
 public function getXsl()
 {
    // Forced XSL (use it from now and then)
