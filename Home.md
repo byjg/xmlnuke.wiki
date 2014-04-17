@@ -8,7 +8,7 @@ Start learning a bit more about the XMLNuke Project reading the [XMLNuke README]
 
 After that [install the XMLNuke](https://github.com/byjg/xmlnuke/wiki/Install-XMLNuke) in your machine, create your first [PHP5 Project](https://github.com/byjg/xmlnuke/wiki/Create-PHP5-Project) and [Getting Started](https://github.com/byjg/xmlnuke/wiki/Getting-started-on-the-Framework-XMLNuke).
 
-Explore our content in all [Wiki Pages](https://github.com/byjg/xmlnuke/wiki/_pages).
+Explore our content in all Wiki Pages by [Alphabetic Order](/byjg/xmlnuke/wiki/_pages) or by [Topics](/byjg/xmlnuke/wiki/Article-by-Topics)
 
 Any question, feel free to contact us.
 
