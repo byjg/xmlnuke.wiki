@@ -67,7 +67,7 @@ or
 ...
 ```
 
-Note that the name of the node is composed with full namespace of the class `Lesson1_Classes_Model3`. You can change this behavior by adding a tag phpdoc style renaming it. We can change the to Model3 adding the follow lines:
+Note that the name of the node is composed with full namespace of the class `Lesson1_Classes_Model3`. You can change this behavior by adding a tag in the  comment of the class to rename it. We can change the to Model3 adding the follow lines:
 
 ```php
 /**
