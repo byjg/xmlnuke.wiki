@@ -10,7 +10,7 @@ This tutorial will explore two XMLNuke controls:
     * Getting submitted data from Context
     * Bind submitted data into a Model
     * Processing Server side Events in the form
-* Putting All Together (the full source)
+* Putting all together (the full source)
 
 # Image Gallery
 
@@ -216,7 +216,7 @@ public function Todo_Event()
 ```
 
 
-# Putting all togheter
+# Putting all together
 
 **Image Gallery Example**
 
