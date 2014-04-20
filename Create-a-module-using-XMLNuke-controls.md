@@ -2,7 +2,15 @@
 
 A XMLNuke controls (former XML Object) is a PHP class in the XMLNuke Core that render a XML data "by hand" and have a snippet associate with it. This classes execute a specific function like form control, calendar, gallery, list, etc. 
 
-The first example, will create a image gallery from an array. 
+This tutorial will explore two XMLNuke controls:
+
+* Image Gallery
+* Form Collection
+    * Several Editing Elements
+    * Getting submitted data from Context
+    * Bind submitted data into a Model
+    * Processing Server side Events in the form
+* Putting All Together (the full source)
 
 # Image Gallery
 
