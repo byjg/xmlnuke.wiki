@@ -203,4 +203,7 @@ What we have to do is create a page to consume this data. Something like this:
 
 # Putting all together
 
-
+* https://github.com/byjg/xmlnuke-lesson1/blob/master/lib/Lesson1/Classes/Model5.class.php
+* https://github.com/byjg/xmlnuke-lesson1/blob/master/lib/Lesson1/Modules/Sample5.class.php
+* https://github.com/byjg/xmlnuke-lesson1/blob/master/httpdocs/sample5.html
+* https://github.com/byjg/xmlnuke-lesson1/blob/master/httpdocs/.htaccess
