@@ -42,6 +42,14 @@
   * **[Sending emails from XMLNuke](/byjg/xmlnuke/wiki/Sending-emails-from-XMLNuke)**
   * **[Use your own XSL for each module](/byjg/xmlnuke/wiki/Use-your-own-XSL-for-each-module)**
 
+## Controllers How-to
+
+  * **[Create a module using XMLNuke controls](/byjg/xmlnuke/wiki/Create-a-module-using-XMLNuke-controls)**
+  * **[Creating a Basic CRUD](/byjg/xmlnuke/wiki/Creating-a-Basic-CRUD)**
+  * **[Render a Model with an Snippet](/byjg/xmlnuke/wiki/Render-a-Model-with-an-Snippet)**
+  * **[Create a Service with XMLNuke and use the HTML to consume it](/byjg/xmlnuke/wiki/Create-a-Service-with-XMLNuke-and-use-the-HTML-to-consume-it)**
+
+
 ## Unit Test / Logging
 
   * **[Create and Run PHPUnit tests for your XMLNuke projects](/byjg/xmlnuke/wiki/Create-and-Run-PHPUnit-tests-for-your-XMLNuke-projects)**
