@@ -206,3 +206,16 @@ public function Todo_Event()
 	\Xmlnuke\Util\Debug::PrintValue('AAA');
 }
 ```
+
+
+# Putting all togheter
+
+**Image Gallery Example**
+
+* https://github.com/byjg/xmlnuke-lesson1/blob/master/lib/Lesson1/Classes/Model1.class.php
+* https://github.com/byjg/xmlnuke-lesson1/blob/master/lib/Lesson1/Modules/Sample1.class.php
+
+**Form Example**
+
+* https://github.com/byjg/xmlnuke-lesson1/blob/master/lib/Lesson1/Classes/Model2.class.php
+* https://github.com/byjg/xmlnuke-lesson1/blob/master/lib/Lesson1/Modules/Sample2.class.php
