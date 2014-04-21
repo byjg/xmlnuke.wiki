@@ -11,7 +11,7 @@ $ <xmlnuke_dir>/utils/runxmlnuke.sh TYPE PARAMETERS
 for example:
 
 ```
-$ <xmlnuke_dir>/utils/runxmlnuke.sh xmlnuke module=Lesson1.Sample1 raw=json xpath=//mediaitem
+$ <xmlnuke_dir>/utils/runxmlnuke.sh xmlnuke <FOLDER_APP> module=Lesson1.Sample1 raw=json xpath=//mediaitem
 ```
 
 The parameter TYPE can be:
@@ -25,7 +25,7 @@ The parameter TYPE can be:
 The SOAP service in command line only work invoking the web method through a GET request. The command line will be something like:
 
 ```
-$ <xmlnuke_dir>/utils/cmdline/runxmlnuke.sh ws ws=/Lesson1.SOAP.SampleWebService svc=getEcho "text=Some Text"
+$ <xmlnuke_dir>/utils/cmdline/runxmlnuke.sh ws <FOLDER_APP> ws=/Lesson1.SOAP.SampleWebService svc=getEcho "text=Some Text"
 ```
 
 ## Create Daemon/Services with XMLNuke
