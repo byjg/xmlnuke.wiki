@@ -41,6 +41,7 @@
   * **[Require SSL access](/byjg/xmlnuke/wiki/Require-SSL-access)**
   * **[Sending emails from XMLNuke](/byjg/xmlnuke/wiki/Sending-emails-from-XMLNuke)**
   * **[Use your own XSL for each module](/byjg/xmlnuke/wiki/Use-your-own-XSL-for-each-module)**
+  * **[Create a SOAP Service](/byjg/xmlnuke/wiki/Create-a-SOAP-Service)**
 
 ## Controllers How-to
 
