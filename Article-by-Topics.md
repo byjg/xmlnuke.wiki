@@ -42,6 +42,7 @@
   * **[Sending emails from XMLNuke](/byjg/xmlnuke/wiki/Sending-emails-from-XMLNuke)**
   * **[Use your own XSL for each module](/byjg/xmlnuke/wiki/Use-your-own-XSL-for-each-module)**
   * **[Create a SOAP Service](/byjg/xmlnuke/wiki/Create-a-SOAP-Service)**
+  * **[Adding a Chart to your page](/byjg/xmlnuke/wiki/Adding-a-Chart-to-your-page)**
 
 ## Controllers How-to
 
@@ -55,5 +56,4 @@
 
   * **[Create and Run PHPUnit tests for your XMLNuke projects](/byjg/xmlnuke/wiki/Create-and-Run-PHPUnit-tests-for-your-XMLNuke-projects)**
   * **[Log4Php to log your code](/byjg/xmlnuke/wiki/Log4Php-to-log-your-code)**
-
 
