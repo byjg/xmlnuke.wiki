@@ -96,3 +96,8 @@ or
 ```
 service sample stop
 ```
+
+# Putting all together
+
+* **Service**: https://github.com/byjg/xmlnuke-lesson1/blob/master/lib/Lesson1/Classes/Service.class.php
+* **Init Conf**: https://github.com/byjg/xmlnuke-lesson1/blob/master/conf/sample.conf
