@@ -48,6 +48,8 @@
 
   * **[Create a module using XMLNuke controls](/byjg/xmlnuke/wiki/Create-a-module-using-XMLNuke-controls)**
   * **[Creating a Basic CRUD](/byjg/xmlnuke/wiki/Creating-a-Basic-CRUD)**
+  * **[Object conversion into XML](/byjg/xmlnuke/wiki/Object-conversion-into-XML)**
+  * **[Guidelines for convert an object into JSON](/byjg/xmlnuke/wiki/Guidelines-for-convert-an-object-into-JSON)**
   * **[Render a Model with an Snippet](/byjg/xmlnuke/wiki/Render-a-Model-with-an-Snippet)**
   * **[Create a Service with XMLNuke and use the HTML to consume it](/byjg/xmlnuke/wiki/Create-a-Service-with-XMLNuke-and-use-the-HTML-to-consume-it)**
 
