@@ -42,6 +42,13 @@ or using \stdClass
 ```php
 $obj = new \stdClass();
 $obj->Client = array( 'Id'=>10, 'Name'=>'Testing' );
+$this->defaultXmlnukeDocument->addXmlnukeObject($obj);
+```
+or using arrays
+
+```php
+$array = array( 'Client' => array('Id'=>10, 'Name'=>'Testing') );
+$this->defaultXmlnukeDocument->addXmlnukeObject( $array );
 ```
 
 # Case 2
