@@ -129,11 +129,11 @@ will render
 
 *This is not possible with XMLNuke*
 
-Remember: XMLNuke produces XML. This structure does not exists in XML. We can "understand" we have an array like the *case 2* if we have 2 or more elements. Therefore if we have one object only XMLNuke will output always json like the *case 1*
+Remember: XMLNuke produces XML. XML does not have this structure explicit. XMLNuke can "understand" an array like the *case 2* if there are 2 or more sibling elements with the same name at the same level. Therefore if we have only one object XMLNuke will output always a class json like in the *case 1*
 
 **Workaround**
 
-The workaround have to be in the client will consume this json. For example, if your client application expects an array of client you can add a few lines to fix this like the code below: 
+The workaround is changing the client that will consume this json. For example, if your client application expects an array of a specific class you can add a few lines to fix this like the code below: 
 
 ```javascript
 if (!is_array(obj.Client))
