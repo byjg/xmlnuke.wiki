@@ -1,5 +1,3 @@
-# Article by Topics
-
 ## Setup / Install / First Project / Concepts
 
   * **[Home](/byjg/xmlnuke/wiki)**
