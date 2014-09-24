@@ -12,6 +12,7 @@ XMLNuke can connect to multiple data sources, from relational databases to semi-
 | JSONDataSet  | Json          | yes  | no    | |
 | SparQLDataSet| SparQl Repositories | yes  | no    | |
 | SocketDataset| Text(Deprecated) | yes  | no    | |
+| NoSQLDataSet | MongoDB       | yes  | yes    | [Connecting to MongoDB](https://github.com/byjg/xmlnuke/wiki/Connecting-To-MongoDB) |
 
 
 
