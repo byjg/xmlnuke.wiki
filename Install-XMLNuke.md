@@ -1,6 +1,55 @@
 ## Installing
 
-The "master" branch of XMLNuke requires PHP 5.3 or higher. If you need run in a previous PHP version you need to download the "php50" branch. 
+XMLNuke requires PHP 5.3 or higher. If you need run in a previous PHP version you need to download the "php50" branch. 
+
+### Composer: Project level installation
+
+Composer can download XMLNuke and create a empty XMLNuke project at the same time. 
+
+To do this you have to create a empty folder and put the following `composer.json` file:
+
+```json
+{
+    "require": {
+        "byjg/xmlnuke": "dev-master"
+    },
+    "scripts": {
+        "post-install-cmd": [
+             "Xmlnuke\\Util\\Composer::postInstallCmd"
+        ],
+	"post-update-cmd" : [
+             "Xmlnuke\\Util\\Composer::postInstallCmd"
+        ]
+    }
+}
+```
+
+and execute the command:
+
+```bash
+composer install
+```
+
+This procedure is valid for existing XMLNuke projects also. 
+
+### Composer: Global installation
+
+You can install XMLNuke globally using composer. To do this execute the command:
+
+```bash
+# use dev-master for stable version
+# use dev-develop for unstable/develop versions
+# use the version number for specific version
+composer global require "byjg/xmlnuke=dev-master"
+```
+
+Make sure that the folder `~/.composer` can be accessible by your web server.
+
+Put the folder `~/.composer/vendor/bin` in the PATH of server:
+
+```bash
+export PATH=~/.composer/vendor/bin:$PATH
+```
 
 ### Command Line for *nix Systems (Linux/BSD/Mac) 
 
