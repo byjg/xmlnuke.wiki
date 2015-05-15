@@ -49,17 +49,17 @@ Setup your _db.anydata-dist.xml
 		<field name="dbconnectionstring">mysql://root@localhost/myproject</field>
 	</row>
 	<row>
-		<field name="dbname">project_staging</field>
+		<field name="dbname">myproject_staging</field>
 		<field name="dbtype">dsn</field>
 		<field name="dbconnectionstring">mysql://root@192.168.1.100/myproject</field>
 	</row>
 	<row>
-		<field name="dbname">accountsystem_test</field>
+		<field name="dbname">myproject_test</field>
 		<field name="dbtype">dsn</field>
 		<field name="dbconnectionstring">mysql://root@192.168.1.200/myproject</field>
 	</row>
 	<row>
-		<field name="dbname">accountsystem_live</field>
+		<field name="dbname">myproject_live</field>
 		<field name="dbtype">dsn</field>
 		<field name="dbconnectionstring">-- DO NOT COMMIT --</field>
 	</row>
